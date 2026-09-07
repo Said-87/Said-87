@@ -1,119 +1,107 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:4F46E5,100:7C3AED&height=220&section=header&text=Said%20Ul%20Amin&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Computer%20Science%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%2FML%20Enthusiast&descAlignY=56&descSize=18" alt="Said Ul Amin profile banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:4F46E5,100:7C3AED&height=220&section=header&text=Said%20Ul%20Amin&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%2FML%20Enthusiast&descAlignY=58&descSize=18" alt="Said Ul Amin Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=760&lines=Building+useful+full-stack+applications;Exploring+AI%2C+machine+learning+%26+automation;Turning+ideas+into+real-world+projects;Learning%2C+building%2C+and+improving+every+day" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&pause=1000&color=6366F1&center=true&vCenter=true&width=760&lines=Building+impactful+full-stack+applications;Exploring+AI%2C+machine+learning+%26+automation;Turning+ideas+into+production-ready+software;Learning%2C+shipping%2C+and+improving+daily" alt="Typing introduction" />
 
 <br />
 
-<a href="https://saidulamin.dev">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/said-ul-amin062/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:saidulamin062@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-saidulamin.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saidulamin.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/said-ul-amin062/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saidulamin062@gmail.com)
 
-<br /><br />
+<br />
 
-<img src="https://komarev.com/ghpvc/?username=Said-87&label=Profile%20Views&color=4F46E5&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/badge/Open%20to-Software%20Internships-22C55E?style=flat-square" alt="Open to software internships" />
+[![Profile Views](https://komarev.com/ghpvc/?username=Said-87&label=Profile%20Views&color=4F46E5&style=flat-square)](https://github.com/Said-87)
+![Open to Internships](https://img.shields.io/badge/Status-Open%20to%20Software%20Internships-22C55E?style=flat-square)
 
 </div>
 
-👨‍💻 About Me
+---
 
-I'm Said Ul Amin, a Computer Science student and developer focused on building practical, user-friendly software.
+## 👨‍💻 About Me
 
-I enjoy working across the full stack—from creating responsive interfaces to developing APIs, databases, and automation tools. I'm also expanding my knowledge of Artificial Intelligence and Machine Learning by applying what I learn to real projects.
+I am a Computer Science student and software developer passionate about building scalable, user-centric web applications and intelligent automation systems.
 
-🔭 Currently building full-stack, AI, and automation projects
+* 🔭 **Currently Building:** Full-stack web applications, RAG pipelines, and automated agent workflows.
+* 🌱 **Expanding Skills:** Advanced JavaScript/TypeScript, Next.js architecture, scalable backend systems, and applied ML.
+* 🧠 **Core Foundations:** Data Structures, Algorithms, and clean System Design patterns.
+* 🤝 **Open For:** Software Engineering and AI/ML internship opportunities.
+* 💬 **Let's Talk About:** Full-stack architecture, React/Next.js, Python, vector search, or API design.
 
-🌱 Learning advanced JavaScript, Next.js, backend development, and machine learning
+---
 
-🧠 Strengthening my Data Structures, Algorithms, and System Design skills
+## 🛠️ Tech Stack
 
-🤝 Open to software development and AI/ML internship opportunities
+<div align="center">
 
-💬 Ask me about JavaScript, React, Python, APIs, or responsive web development
-
-⚡ I learn best by turning ideas into working projects
-
-🛠️ Tech Stack
-
-Languages
-
+### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,html,css&theme=dark" alt="C++, Java, Python, JavaScript, HTML, and CSS" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,html,css&theme=dark" alt="Languages" />
 </p>
 
-Frontend
-
+### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" alt="React, Next.js, Tailwind CSS, and Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend Frameworks" />
 </p>
 
-Backend & Databases
-
+### Backend & Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=dark" alt="Node.js, Express, MongoDB, MySQL, and Firebase" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=dark" alt="Backend & Storage" />
 </p>
 
-Tools & Platforms
-
+### Tools & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postman,npm&theme=dark" alt="Git, GitHub, VS Code, Figma, Linux, Postman, and npm" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,figma,npm&theme=dark" alt="Tools & Environments" />
 </p>
 
-🚀 Featured Projects
+</div>
 
-<p align="center">
-  A selection of projects that reflect my work in full-stack development, AI, and automation.
-</p>
+---
+
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">📚 Koha Library Management System</h3>
-      <p>A customized library platform with a modern, responsive OPAC experience for students and staff.</p>
-      <ul>
-        <li>Responsive catalog and book-discovery interface</li>
-        <li>Campus navigation and administrative workflows</li>
-        <li>Reusable Koha theme packaged as a plugin</li>
-      </ul>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Koha-0B3D91?style=flat-square" alt="Koha" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3 align="center">🧠 Telecom RAG Knowledge Assistant</h3>
-      <p>An AI assistant that retrieves approved telecom information and returns grounded, source-aware answers.</p>
+      <p align="center"><em>Semantic search and grounded question-answering system.</em></p>
       <ul>
-        <li>Document cleaning, chunking, and indexing</li>
-        <li>Semantic retrieval using a vector database</li>
-        <li>Source citations and unsupported-query refusal</li>
+        <li>Automated document chunking, indexing, and vector embedding pipelines.</li>
+        <li>Implemented semantic retrieval via vector storage to cut hallucination rates.</li>
+        <li>Enforced strict source citations and built guardrails to reject unsupported queries.</li>
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/ChromaDB-5A29E4?style=flat-square" alt="ChromaDB" />
-        <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
-        <img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" />
+        <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+        <img src="https://img.shields.io/badge/RAG_Pipeline-4F46E5?style=flat-square" alt="RAG" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📚 Koha Library Management Interface</h3>
+      <p align="center"><em>Modernized institutional catalog with responsive design.</em></p>
+      <ul>
+        <li>Engineered a modern, responsive OPAC theme packaged as a reusable plugin.</li>
+        <li>Optimized catalog search accessibility and visual hierarchy for students and staff.</li>
+        <li>Streamlined administrative workflows on enterprise Linux environments.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Koha_ILS-0B3D91?style=flat-square" alt="Koha" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🤖 Safex AI Assistant</h3>
-      <p>A WhatsApp automation assistant that detects incoming messages and generates fast, relevant replies.</p>
+      <p align="center"><em>Intelligent messaging automation and agent framework.</em></p>
       <ul>
-        <li>Automated browser and messaging workflows</li>
-        <li>Message processing and response generation</li>
-        <li>Flask-based application structure</li>
+        <li>Automated dynamic browser sessions and incoming message dispatching.</li>
+        <li>Built response-generation logic inside a modular Flask backend.</li>
+        <li>Implemented error handling and session recovery for 24/7 uptime.</li>
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -123,16 +111,16 @@ Tools & Platforms
     </td>
     <td width="50%" valign="top">
       <h3 align="center">📈 AI Automation ROI Calculator</h3>
-      <p>A client-focused calculator for estimating the time and cost savings created by AI-powered automation.</p>
+      <p align="center"><em>Client-facing business decision and cost-savings model.</em></p>
       <ul>
-        <li>Configurable business and staffing inputs</li>
-        <li>Transparent savings calculations</li>
-        <li>Comparison scenarios and clear results</li>
+        <li>Interactive parameters for labor hours, repetitive operational tasks, and tooling costs.</li>
+        <li>Real-time calculations projecting estimated annualized cost and efficiency gains.</li>
+        <li>Clean, responsive UI with zero-dependency vanilla architecture.</li>
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
       </p>
     </td>
   </tr>
@@ -144,122 +132,76 @@ Tools & Platforms
   </a>
 </div>
 
-📚 Currently Learning
+---
 
-Learning Track
+## 📚 Currently Learning
 
-Technologies & Concepts
+| Track | Technologies & Focus Areas |
+| :--- | :--- |
+| **🌐 Modern Frontend** | Advanced JavaScript (ESNext), React design patterns, Next.js App Router, responsive performance |
+| **⚙️ Backend & Systems** | Node.js, Express, RESTful architecture, secure JWT/OAuth authentication, MongoDB schema design |
+| **🤖 AI & Automation** | Retrieval-Augmented Generation (RAG), vector databases (ChromaDB), automated workflows |
+| **🧩 CS Fundamentals** | Data Structures, Algorithms, time/space complexity optimization, scalable system architecture |
 
-🌐 Modern Frontend
+---
 
-Advanced JavaScript, React, Next.js, responsive UI architecture
+## 🎯 2026 Roadmap
 
-⚙️ Backend Development
+| Milestone | Focus Area | Target Deliverable |
+| :---: | :--- | :--- |
+| **01** | **Full-Stack Engineering** | Ship and deploy production-grade applications featuring robust auth, clean APIs, and modern databases. |
+| **02** | **Applied AI/ML** | Build grounded, benchmarked RAG pipelines with reliable context retrieval and monitoring. |
+| **03** | **Algorithmic Mastery** | Daily practice in Data Structures and Algorithms targeting competitive problem-solving patterns. |
+| **04** | **Open Source** | Merge valuable pull requests, documentation improvements, and bug fixes into active open-source tools. |
+| **05** | **Industry Experience** | Secure a Software Engineering or AI/ML internship to solve real-world production challenges. |
+| **06** | **Cloud & Infrastructure** | Master Docker containerization, CI/CD deployment pipelines, and scalable cloud fundamentals. |
 
-Node.js, Express, REST APIs, authentication, MongoDB
+---
 
-🤖 AI & Automation
-
-Machine-learning fundamentals, RAG systems, Python automation
-
-🧩 Computer Science
-
-Data Structures, Algorithms, System Design, problem-solving patterns
-
-🎯 2026 Roadmap
-
-Priority
-
-Focus Area
-
-Target Outcome
-
-01
-
-Full-Stack Development
-
-Build and deploy applications with responsive interfaces, APIs, authentication, and databases.
-
-02
-
-AI & Machine Learning
-
-Ship practical AI solutions with grounded outputs, useful evaluation, and clear documentation.
-
-03
-
-Problem Solving
-
-Build consistency in Data Structures and Algorithms through regular practice.
-
-04
-
-Open Source
-
-Contribute useful fixes, documentation, or features to real projects.
-
-05
-
-Industry Experience
-
-Complete a meaningful software or AI internship and document the results.
-
-06
-
-Cloud & Scalability
-
-Learn deployment workflows and the foundations of scalable backend systems.
-
-📊 GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/Said-87">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Said-87&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Said's GitHub statistics" />
-  </a>
-  <a href="https://github.com/Said-87?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Said-87&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Said's most-used languages" />
-  </a>
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Said-87&theme=tokyonight&hide_border=true" alt="Said's GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Said-87&theme=tokyo-night&hide_border=true&area=true" alt="Said's GitHub activity graph" />
-</p>
-
-<p align="center">
-  <sub>Language statistics are based on public repository code and do not represent my complete skill level.</sub>
-</p>
-
-🤝 Let's Connect
-
-I'm always happy to connect with developers, students, mentors, and teams working on meaningful technology.
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<a href="https://github.com/Said-87">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/said-ul-amin062/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://saidulamin.dev">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:saidulamin062@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
+<p align="center">
+  <a href="https://github.com/Said-87">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Said-87&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  </a>
+  <a href="https://github.com/Said-87?tab=repositories">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Said-87&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  </a>
+</p>
 
-<br /><br />
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Said-87&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-“Build with purpose. Learn with curiosity. Improve with every project.”
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Said-87&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
 
-<br />
-
-⭐ If you find my work useful, consider starring a repository!
+<sub><em>Language statistics reflect public repository code contributions.</em></sub>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:2563EB&height=120&section=footer" alt="Footer banner" />
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Said-87)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/said-ul-amin062/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saidulamin.dev)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saidulamin062@gmail.com)
+
+<br /><br />
+
+> *"Build with purpose. Learn with curiosity. Improve with every project."*
+
+⭐ **If you find any of my repositories useful, don't hesitate to drop a star!**
+
+<br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:2563EB&height=120&section=footer" alt="Footer Banner" />
+
+</div>
