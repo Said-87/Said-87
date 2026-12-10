@@ -164,10 +164,10 @@ I am a Computer Science student and software developer passionate about building
 
 <p align="center">
   <a href="https://github.com/Said-87">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Said-87&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Said-87&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" alt="GitHub Statistics" />
   </a>
   <a href="https://github.com/Said-87?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Said-87&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Said-87&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Most Used Languages" />
   </a>
 </p>
 
