@@ -163,12 +163,8 @@ I am a Computer Science student and software developer passionate about building
 <div align="center">
 
 <p align="center">
-  <a href="https://github.com/Said-87">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Said-87&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" alt="GitHub Statistics" />
-  </a>
-  <a href="https://github.com/Said-87?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Said-87&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Most Used Languages" />
-  </a>
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Statistics" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
@@ -176,10 +172,15 @@ I am a Computer Science student and software developer passionate about building
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Said-87&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+  <img width="98%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Activity Graph" />
 </p>
 
-<sub><em>Language statistics reflect public repository code contributions.</em></sub>
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Languages" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" />
+</p>
+
+<sub><em>Analytics are automatically updated every day using GitHub Actions.</em></sub>
 
 </div>
 
